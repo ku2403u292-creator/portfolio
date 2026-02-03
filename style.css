@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  color: orange;
+}
+
+.project-card {
+  background: #1e1e1e;
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
